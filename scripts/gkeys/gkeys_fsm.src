@@ -1,0 +1,4 @@
+# Источники DUT gkeys_fsm (Verilog-2005).
+# Используется тестбенчем run_test_gkeys_fsm.sh в scripts/gkeys/.
+src/gkeys/gkeys_fsm.v
+src/gkeys/gkeys_assembly.v

@@ -1,0 +1,17 @@
+[*]
+[*] vhlibvgkeys - dport_ram_256x36: dual-port RAM 256x36
+[*]
+[dumpfile] "../../build/dport_ram_256x36_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+dport_ram_256x36_tb.clk
+dport_ram_256x36_tb.we_a
+dport_ram_256x36_tb.addr_a[7:0]
+dport_ram_256x36_tb.wdata_a[35:0]
+dport_ram_256x36_tb.re_b
+dport_ram_256x36_tb.addr_b[7:0]
+dport_ram_256x36_tb.rdata_b[35:0]

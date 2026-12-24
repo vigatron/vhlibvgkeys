@@ -1,0 +1,17 @@
+[*]
+[*] vhlibvgkeys - dport_ram_1024x8: dual-port RAM 1024x8
+[*]
+[dumpfile] "../../build/dport_ram_1024x8_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+dport_ram_1024x8_tb.clk
+dport_ram_1024x8_tb.we_a
+dport_ram_1024x8_tb.addr_a[9:0]
+dport_ram_1024x8_tb.wdata_a[7:0]
+dport_ram_1024x8_tb.re_b
+dport_ram_1024x8_tb.addr_b[9:0]
+dport_ram_1024x8_tb.rdata_b[7:0]

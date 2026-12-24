@@ -1,0 +1,3 @@
+# Источники DUT gkeys_assembly (Verilog-2005).
+# Используется тестбенчем run_test_gkeys_assembly.sh в scripts/gkeys/.
+src/gkeys/gkeys_assembly.v

@@ -1,0 +1,17 @@
+[*]
+[*] vhlibvgkeys - dport_ram_512x16: dual-port RAM 512x16
+[*]
+[dumpfile] "../../build/dport_ram_512x16_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+dport_ram_512x16_tb.clk
+dport_ram_512x16_tb.we_a
+dport_ram_512x16_tb.addr_a[8:0]
+dport_ram_512x16_tb.wdata_a[15:0]
+dport_ram_512x16_tb.re_b
+dport_ram_512x16_tb.addr_b[8:0]
+dport_ram_512x16_tb.rdata_b[15:0]

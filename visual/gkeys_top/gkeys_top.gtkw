@@ -1,0 +1,56 @@
+[*]
+[*] vhlibvgkeys - gkeys_top: поток GKeys -> таблица 256 x 36
+[*]
+[dumpfile] "../../build/gkeys_top_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+gkeys_top_tb.clk
+gkeys_top_tb.rst
+[color] 7
+gkeys_top_tb.clr
+[color] 3
+gkeys_top_tb.we_a
+@22
+gkeys_top_tb.addr_a[8:0]
+[color] 3
+gkeys_top_tb.wdata_a[15:0]
+@28
+[color] 3
+gkeys_top_tb.busy
+gkeys_top_tb.done
+[color] 5
+gkeys_top_tb.error
+gkeys_top_tb.err_code[1:0]
+gkeys_top_tb.rd_en
+@22
+gkeys_top_tb.rd_addr[7:0]
+@28
+[color] 3
+gkeys_top_tb.rd_data[35:0]
+@22
+[color] 4
+gkeys_top_tb.dut.keyscnt[7:0]
+gkeys_top_tb.dut.databyte[7:0]
+gkeys_top_tb.dut.buf_re
+gkeys_top_tb.dut.buf_addr[8:0]
+gkeys_top_tb.dut.buf_rdata[15:0]
+gkeys_top_tb.dut.asm_wr
+@22
+gkeys_top_tb.dut.asm_out_addr[7:0]
+gkeys_top_tb.dut.asm_outL[1:0]
+gkeys_top_tb.dut.asm_out0[7:0]
+gkeys_top_tb.dut.asm_out1[7:0]
+gkeys_top_tb.dut.asm_out2[7:0]
+gkeys_top_tb.dut.asm_out3[7:0]
+[color] 3
+gkeys_top_tb.dut.u_fsm.state[4:0]
+gkeys_top_tb.dut.skip_bits_en
+gkeys_top_tb.dut.skip_bits_cnt[2:0]
+gkeys_top_tb.dut.asm_en
+gkeys_top_tb.dut.asm_intype[2:0]
+gkeys_top_tb.dut.asm_inbyte[7:0]
+gkeys_top_tb.dut.asm_done

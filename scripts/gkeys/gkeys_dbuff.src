@@ -1,0 +1,4 @@
+# Источники DUT gkeys_dbuff (Verilog-2005).
+# Используется тестбенчем run_test_gkeys_dbuff.sh в scripts/gkeys/.
+src/bram/dport_ram_512x16.v
+src/gkeys/gkeys_dbuff.v

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Тестбенч gkeys_top_qwen3_5_4b_vec_2560_tb (реальный поток examples/vectors/qwen3.5-4b-vec-2560/GKeys.bin).
+# См. scripts/tb_lib.sh
+SRC_FILE=scripts/gkeys/gkeys_top.src
+TB=tests/gkeys_top/gkeys_top_qwen3.5-4b-vec-2560_tb.sv
+RESULT_MODE=passed
+
+source "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/tb_lib.sh"
+tb_main "$@"

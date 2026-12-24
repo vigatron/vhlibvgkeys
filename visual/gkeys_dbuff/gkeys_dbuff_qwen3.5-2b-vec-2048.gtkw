@@ -1,0 +1,39 @@
+[*]
+[*] vhlibvgkeys - gkeys_dbuff: real stream qwen3.5-2b-vec-2048
+[*]
+[dumpfile] "../../build/gkeys_dbuff_qwen3.5-2b-vec-2048_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.clk
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.rst
+[color] 7
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.clr
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.skip_bits_en
+[color] 3
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.re_b
+@22
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.addr_b[8:0]
+[color] 3
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.rdata_b[15:0]
+@28
+[color] 4
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.skip_bits_cnt[2:0]
+[color] 2
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.keyscnt[7:0]
+@22
+[color] 3
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.databyte[7:0]
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.datacur[15:0]
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.datanxt[15:0]
+@28
+[color] 4
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.bitptr[3:0]
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.state[2:0]
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.ready_q
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.prefetch_req_q
+@22
+gkeys_dbuff_qwen3_5_2b_vec_2048_tb.dut.rd_next[9:0]

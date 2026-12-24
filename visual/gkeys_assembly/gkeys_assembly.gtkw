@@ -1,0 +1,32 @@
+[*]
+[*] vhlibvgkeys - gkeys_assembly: сборка GKeys для записи в таблицу
+[*]
+[dumpfile] "../../build/gkeys_assembly_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+gkeys_assembly_tb.clk
+gkeys_assembly_tb.rst
+[color] 7
+gkeys_assembly_tb.clr
+gkeys_assembly_tb.en
+gkeys_assembly_tb.done
+@22
+[color] 4
+gkeys_assembly_tb.intype[2:0]
+[color] 3
+gkeys_assembly_tb.inbyte[7:0]
+@28
+gkeys_assembly_tb.wr
+[color] 5
+gkeys_assembly_tb.out_addr[7:0]
+@22
+[color] 3
+gkeys_assembly_tb.outL[1:0]
+gkeys_assembly_tb.out0[7:0]
+gkeys_assembly_tb.out1[7:0]
+gkeys_assembly_tb.out2[7:0]
+gkeys_assembly_tb.out3[7:0]

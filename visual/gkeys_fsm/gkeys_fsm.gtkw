@@ -1,0 +1,41 @@
+[*]
+[*] vhlibvgkeys - gkeys_fsm: FSM разбора потока GKeys
+[*]
+[dumpfile] "../../build/gkeys_fsm_tb.vcd"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+[sst_expanded] 1
+[sst_vpaned_height] 320
+@28
+gkeys_fsm_tb.clk
+gkeys_fsm_tb.rst
+[color] 7
+gkeys_fsm_tb.clr
+[color] 3
+gkeys_fsm_tb.skip_bits_en
+@22
+[color] 4
+gkeys_fsm_tb.skip_bits_cnt[2:0]
+[color] 2
+gkeys_fsm_tb.keyscnt[7:0]
+@22
+[color] 3
+gkeys_fsm_tb.databyte[7:0]
+gkeys_fsm_tb.bitpos
+@28
+[color] 2
+gkeys_fsm_tb.busy
+gkeys_fsm_tb.done
+[color] 5
+gkeys_fsm_tb.error
+gkeys_fsm_tb.err_code[1:0]
+[color] 4
+gkeys_fsm_tb.asm_en
+@22
+gkeys_fsm_tb.asm_intype[2:0]
+gkeys_fsm_tb.asm_inbyte[7:0]
+gkeys_fsm_tb.asm_done
+gkeys_fsm_tb.asm_wr
+[color] 3
+gkeys_fsm_tb.dut.state[4:0]

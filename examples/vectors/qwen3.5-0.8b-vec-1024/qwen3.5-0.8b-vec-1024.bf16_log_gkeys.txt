@@ -1,0 +1,21 @@
+
+ >>> Global DB Keys List <<< Total : 17 keys
+
+SEQ #000   L=2  R=3 T=[m]      04 04                                 CNT=   37  | STAT | 
+SEQ #001   L=2  R=2 T=[m]      03 03                                 CNT=   19  | STAT | 
+SEQ #002   L=2  R=3 T=[*]      04 05                                 CNT=   18  | STAT | 
+SEQ #003   L=2  R=2 T=[*]      03 02                                 CNT=   14  | STAT | 
+SEQ #004   L=1  R=3 T=[s]      05                                    CNT=  114  | STAT | 
+SEQ #005   L=1  R=2 T=[s]      03                                    CNT=  113  | STAT | 
+SEQ #006   L=1  R=1 T=[s]      01                                    CNT=   86  | STAT | 
+SEQ #007   L=1  R=3 T=[s]      04                                    CNT=  115  | STAT | 
+SEQ #008   L=1  R=2 T=[s]      02                                    CNT=   85  | STAT | 
+SEQ #009   L=1  R=3 T=[s]      06                                    CNT=   78  | STAT | 
+SEQ #010   L=1  R=1 T=[s]      00                                    CNT=   52  | STAT | 
+SEQ #011   L=1  R=3 T=[s]      07                                    CNT=   29  | STAT | 
+SEQ #012   L=1  R=4 T=[s]      08                                    CNT=    2  | STAT | 
+SEQ #013   L=2  R=3 T=[*]      03 04                                 CNT=   34  | STAT | 
+SEQ #014   L=2  R=3 T=[m]      05 05                                 CNT=   22  | STAT | 
+SEQ #015   L=2  R=3 T=[*]      05 04                                 CNT=   18  | STAT | 
+SEQ #016   L=2  R=3 T=[*]      05 06                                 CNT=   13  | STAT | 
+

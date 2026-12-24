@@ -1,0 +1,3 @@
+# Источники DUT DPORT_RAM_512x16 (Verilog-2005).
+# Используется тестбенчами run_test_*.sh в scripts/dport_ram_512x16/.
+src/bram/dport_ram_512x16.v
