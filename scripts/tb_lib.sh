@@ -157,9 +157,18 @@ sim() {
     check_config
     check_dut_verilog2005
     build
-    # `|| true` нужен: set -euo pipefail разрушает скрипт до check_result,
-    # если vvp завершится с ненулевым кодом ($fatal в TB).
-    ( cd "$ROOT" && vvp "$SIM" ) | tee "$LOG" || true
+    # vvp может завершиться с ненулевым кодом ($fatal в TB); не даём
+    # set -e прервать скрипт до проверки кода возврата и лога.
+    local vvp_rc=0
+    set +e
+    ( cd "$ROOT" && vvp "$SIM" ) | tee "$LOG"
+    vvp_rc=${PIPESTATUS[0]}
+    set -e
+
+    if [ "$vvp_rc" -ne 0 ]; then
+        echo "RESULT: FAILED (vvp exit code $vvp_rc, лог: $LOG)"
+        return 1
+    fi
 
     if ! check_result; then
         echo "RESULT: FAILED (лог: $LOG)"

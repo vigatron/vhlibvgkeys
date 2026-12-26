@@ -78,7 +78,59 @@ EOF
         ;;
 esac
 
+if [ ${#TEST_SCRIPTS[@]} -eq 0 ]; then
+    echo "ERROR: не найдено ни одного scripts/**/run_test_*.sh" >&2
+    exit 1
+fi
+
+# Каждый tests/**/*.sv должен иметь свой run_test_*.sh (TB=...),
+# иначе новый тестбенч молча не попадёт в прогон.
+check_tb_coverage() {
+    local -a tb_files=()
+    mapfile -t tb_files < <(find "$ROOT/tests" -type f -name '*.sv' | sort)
+
+    if [ ${#tb_files[@]} -eq 0 ]; then
+        echo "ERROR: не найдено тестбенчей tests/**/*.sv" >&2
+        exit 1
+    fi
+
+    local -A covered=()
+    local script line tb
+    for script in "${TEST_SCRIPTS[@]}"; do
+        tb=""
+        while IFS= read -r line; do
+            if [[ "$line" =~ ^[[:space:]]*TB=([^[:space:]#]+) ]]; then
+                tb="${BASH_REMATCH[1]}"
+            fi
+        done < "$script"
+        if [ -z "$tb" ]; then
+            echo "ERROR: в $script не задан TB=" >&2
+            exit 1
+        fi
+        covered["$tb"]=1
+    done
+
+    local missing=0 f rel
+    for f in "${tb_files[@]}"; do
+        rel="${f#"$ROOT"/}"
+        if [ -z "${covered[$rel]:-}" ]; then
+            echo "ERROR: тестбенч не запускается ни одним run_test_*.sh: $rel" >&2
+            missing=1
+        fi
+    done
+
+    if [ "$missing" -ne 0 ]; then
+        echo "ERROR: добавьте run_test_*.sh с TB=<путь к .sv>" >&2
+        exit 1
+    fi
+
+    echo "Покрытие тестбенчей: ${#tb_files[@]} .sv, все покрыты run_test_*.sh"
+}
+
+check_tb_coverage
+
 # Запуск каждого тестбенча
+TOTAL=${#TEST_SCRIPTS[@]}
 PASSED=0
 FAILED=0
 FAILED_LIST=()
@@ -87,7 +139,9 @@ for script in "${TEST_SCRIPTS[@]}"; do
     script_name="$(basename "$script")"
 
     if [ ! -f "$script" ]; then
-        echo "WARNING: $script_name не найден, пропуск" >&2
+        echo "ERROR: $script_name не найден" >&2
+        FAILED=$((FAILED + 1))
+        FAILED_LIST+=("$script_name")
         continue
     fi
 
@@ -109,14 +163,17 @@ done
 
 echo ""
 echo "============================================================"
-echo "ИТОГО: PASSED=$PASSED, FAILED=$FAILED"
-if [ ${#FAILED_LIST[@]} -gt 0 ]; then
-    echo "Проваленные:"
-    for f in "${FAILED_LIST[@]}"; do
-        echo "  $f"
-    done
+echo "ИТОГО: PASSED=$PASSED, FAILED=$FAILED, TOTAL=$TOTAL"
+if [ "$FAILED" -ne 0 ] || [ "$PASSED" -ne "$TOTAL" ]; then
+    if [ ${#FAILED_LIST[@]} -gt 0 ]; then
+        echo "Проваленные:"
+        for f in "${FAILED_LIST[@]}"; do
+            echo "  $f"
+        done
+    fi
     echo "============================================================"
     exit 1
 fi
+echo "ALL PASSED: $PASSED/$TOTAL тестбенчей"
 echo "============================================================"
 exit 0
